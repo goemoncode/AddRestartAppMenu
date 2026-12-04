@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xml>
-	<Name value="AddRestartAppMenu"/>
-	<DisplayName value="AddRestartAppMenu"/>
-	<Version value="1.1.0"/>
-	<Description value="This mod adds a menu and console command to restart/quit the game app."/>
-	<Author value="goemoncode"/>
-	<Website value=""/>
+	<Name value="AddRestartAppMenu" />
+	<DisplayName value="Add Restart App Menu" />
+	<Version value="1.2.0" />
+	<Description value="Adds Restart and Quit options to the pause menu." />
+	<Author value="goemoncode" />
+	<Website value="" />
 </xml>

@@ -1,3 +1,3 @@
 Key,File,Type,UsedInMainMenu,NoTranslate,english,Context / Alternate Text,german,spanish,french,italian,japanese,koreana,polish,brazilian,russian,turkish,schinese,tchinese
-xuiMenuRestart,UI,XUI,x,,Restart,,Neustart,reiniciar,Redémarrage,Riavvio,再起動,재시작,ponowne uruchomienie,reiniciar,перезапуск,Yeniden başlatma,重启游戏,重新啟動
-xuiMenuQuit,UI,XUI,,,Quit,,,,,,アプリを終了,,,,,,,
+xuiMenuRestart,UI,XUI,,,Restart,,Neu starten,Reiniciar,Redémarrer,Riavvia,再起動,재시작,Uruchom ponownie,Reiniciar,Перезапустить,Yeniden Başlat,重启游戏,重新啟動
+xuiMenuQuit,UI,XUI,,,Quit,,Spiel beenden,Salir del juego,Quitter le jeu,Esci dal gioco,ゲームを終了,게임 종료,Wyjdź z gry,Sair do jogo,Выйти из игры,Oyundan Çık,关闭游戏,關閉遊戲
